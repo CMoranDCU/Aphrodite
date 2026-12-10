@@ -1,0 +1,22 @@
+{
+  "files.associations": {
+    "stdio.h": "c",
+    "despair_stdio.h": "c",
+    "despair_stdint.h": "c",
+    "pci.h": "c",
+    "assembly.h": "c",
+    "sata.h": "c",
+    "vga.h": "c",
+    "eth.h": "c",
+    "despair_stdlib.h": "c",
+    "despair_string.h": "c",
+    "cmos.h": "c",
+    "stdarg.h": "c",
+    "vcruntime.h": "c",
+    "acpi.h": "c",
+    "despair_stdargs.h": "c",
+    "pic.h": "c",
+    "serial.h": "c"
+  },
+  "git.ignoreLimitWarning": true
+}

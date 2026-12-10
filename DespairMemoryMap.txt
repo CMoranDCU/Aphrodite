@@ -1,0 +1,4 @@
+Memory: 
+    - 1M (Kernel is loaded) size; 2M
+    - 3M (SATA addresses) size; 2M
+    - 5M (XHCI/EHCI Addresses) size; 1M
